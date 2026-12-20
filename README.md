@@ -12,7 +12,7 @@ Releases will live here once they're ready. Right now, there's nothing to downlo
 
 ## 🍳 What's Happening in the Kitchen?
 
-We're currently cooking the `cargo build` on an **Intel Pentium / Atom dual-core with 2 GB of RAM**. 🔥
+We're currently cooking the `cargo build` on an **Intel Atom dual-core with 2 GB of RAM**. 🔥
 
 Yes, really. The fan is screaming, the laptop is warm enough to fry an egg, and we're pretty sure we saw the progress bar blink twice. The release is still a while away, but we promise it's worth the wait.
 
