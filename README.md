@@ -16,6 +16,12 @@ We're currently cooking the `cargo build` on an **Intel Atom dual-core with 2 GB
 
 Yes, really. The fan is screaming, the laptop is warm enough to fry an egg, and we're pretty sure we saw the progress bar blink twice. The release is still a while away, but we promise it's worth the wait.
 
+## 🍄 Meet Mozo
+
+**Mozo is the dedicated harness behind Palacio, built from scratch.**
+
+No borrowed shortcuts and no off-the-shelf wrapper. Mozo is designed from day one for one job: running your agents in Palacio, reliably, and in a way you can actually see and control.
+
 ## ✨ What's Coming in the First Version
 
 - 💬 **Just chat**: talk to your agent like you would to a teammate
