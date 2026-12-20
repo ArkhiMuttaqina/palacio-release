@@ -1,4 +1,6 @@
-# 🏛️ Palacio
+<p align="center">
+  <img src="assets/wordmark.png" alt="Palacio" width="360">
+</p>
 
 **Project Palacio is a palace for your agentic harness.**
 
@@ -20,7 +22,7 @@ Yes, really. The fan is screaming, the laptop is warm enough to fry an egg, and 
 
 **Mozo is the dedicated harness behind Palacio, built from scratch.**
 
-No borrowed shortcuts and no off-the-shelf wrapper. Mozo is designed from day one for one job: running your agents in Palacio, reliably, and in a way you can actually see and control.
+Mozo is designed from day one for one job: running your agents in Palacio, reliably, and in a way you can actually see and control. It lives right inside Palacio itself, so there is no separate runtime to set up.
 
 ## ✨ What's Coming in the First Version
 
