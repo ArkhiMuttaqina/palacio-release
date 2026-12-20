@@ -16,12 +16,17 @@ We're currently cooking the `cargo build` on an **Intel Pentium / Atom dual-core
 
 Yes, really. The fan is screaming, the laptop is warm enough to fry an egg, and we're pretty sure we saw the progress bar blink twice. The release is still a while away, but we promise it's worth the wait.
 
-## ✨ What to Expect
+## ✨ What's Coming in the First Version
 
-- 🧠 **Simple by default**: open it, and it just works
-- 🎛️ **Powerful by design**: dive deeper whenever you need more control
-- 🧩 **Flexible by nature**: shape it your way, no boundaries
-- 🤝 **One place for all your agents**: build, manage, and orchestrate together
+- 💬 **Just chat**: talk to your agent like you would to a teammate
+- 🌳 **Agents that delegate**: a main agent can spin up helper agents, even a whole swarm, to get the job done
+- 🔍 **See everything**: follow what each agent does, which tools it uses, and what went wrong, step by step
+- 🛑 **Stay in control**: an agent wandering off track? Hit Stop
+- 🧠 **Simple by default, powerful by design**: starts easy, goes deep when you need it
+
+## 🦀 Built with Rust
+
+Written in Rust, so it's meant to be light and quick once it's running. (Compiling it, as you can see above, is another story.)
 
 ## 📦 Releases
 
