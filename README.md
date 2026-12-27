@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/readme-hero.webp" alt="For the creator, the developer, the researcher and the innovator. And most of all, you." width="880">
+  <a href="https://arkhimuttaqina.github.io/palacio-release/"><img src="assets/readme-hero.webp" alt="For the creator, the developer, the researcher and the innovator. And most of all, you." width="880"></a>
 </p>
 
 <p align="center"><strong>Your own team of AI agents, at home on your own computer.</strong><br>Ask once. Follow along. Make the call.</p>
 
-<p align="center"><a href="#so-much-room-in-here">Features</a> · <a href="#one-file-one-command-youre-home">Install</a> · <a href="#the-story-so-far">Releases</a> · <a href="LICENSE">License</a></p>
+<p align="center"><a href="https://arkhimuttaqina.github.io/palacio-release/">Website</a> · <a href="#so-much-room-in-here">Features</a> · <a href="#one-file-one-command-youre-home">Install</a> · <a href="#the-story-so-far">Releases</a> · <a href="LICENSE">License</a></p>
 
 > [!NOTE]
 > **The gates open soon.** The first public download isn't here yet. Choose **Watch → Custom → Releases** and you'll hear the moment it is.
