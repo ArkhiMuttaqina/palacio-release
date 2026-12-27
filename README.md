@@ -52,7 +52,7 @@ Nothing yet. Watch this repo to get notified when the first release lands.
 
 ## 📄 License
 
-Published together with the first release. See [LICENSE](LICENSE).
+Palacio is closed source and licensed to one person; an organization needs a separate written agreement. See [LICENSE](LICENSE).
 
 ---
 
