@@ -4,68 +4,109 @@
 
 <p align="center"><strong>Your own team of AI agents, at home on your own computer.</strong><br>Ask once. Follow along. Make the call.</p>
 
-<p align="center"><a href="https://arkhimuttaqina.github.io/palacio-release/">Website</a> · <a href="#so-much-room-in-here">Features</a> · <a href="#one-file-one-command-youre-home">Install</a> · <a href="#the-story-so-far">Releases</a> · <a href="LICENSE">License</a></p>
+<p align="center"><a href="https://arkhimuttaqina.github.io/palacio-release/">Try the demos</a> · <a href="#what-it-does">Features</a> · <a href="#install">Install</a> · <a href="#questions">Questions</a> · <a href="#releases">Releases</a> · <a href="LICENSE">License</a></p>
 
 > [!NOTE]
-> **The gates open soon.** The first public download isn't here yet. Choose **Watch → Custom → Releases** and you'll hear the moment it is.
+> There is no public download yet. Choose **Watch → Custom → Releases** and GitHub will tell you when there is.
 
-## One ask. A whole team on it.
+## You ask one agent. It brings the rest.
 
-Tell one agent what you need. It calls in the right help, shows you the work, and comes back to you for the big moment.
+You ask for a newsletter. Chief splits the work, Writer drafts it, Checker finds a wrong total and has it corrected. Then everything stops until you approve.
 
-- "Turn my notes into a newsletter. Then do it every Friday."
-- "Fix the login bug, and have someone check the fix."
-- "Read these five papers. Where do they disagree?"
-- "Here's a rough idea. Give me a plan I can start on Monday."
+<img src="assets/readme-app.webp" alt="A chat in Palacio. Chief handed work to Writer and Checker, and asks for approval to send a newsletter to 214 people." width="100%">
 
-## Pals that fit the moment
+<sub>Pictures on this page come from the website's demos and show sample content.</sub>
 
-Every agent has a Pal. And we built an engine just to bring Pals to life. It draws each blink, stretch and glance as it happens. Lost in thought. Juggling five things at once. Delighted to be done. One look, and you know.
+## What it does
 
-## Ready before you are.
+### Tasks that can be sent back
 
-Palacio is built on Rust, from the server to the agent engine.
+Give a task an owner, a reviewer and the things it has to wait for. Agents answer comments on it. A run that fails marks the task blocked, with the reason.
+
+<img src="assets/readme-board.webp" alt="A task board with four columns: to do, in progress, in review and done." width="100%">
+
+### Workflows you draw
+
+Put a trigger, agents, conditions and your own approval on a canvas. Start it on a schedule, by hand, or when another app calls. You edit a draft, and only the version you publish runs.
+
+<img src="assets/readme-flow.webp" alt="A workflow of five steps that has stopped at the approval." width="100%">
+
+### Your own browser
+
+Link the Chromium or Firefox browser you already use and choose which agents may work in it. Paying, sending, deleting and typing a password each have a rule: allow, ask or block. They ask by default. You can watch the tab live, and when you touch the page the agent waits.
+
+<img src="assets/readme-browser.webp" alt="An agent at a checkout page asks before it pays 48 dollars, beside the four rules." width="100%">
+
+### And the rest
 
 | | |
 | --- | --- |
-| **26 ms** | to start Palacio |
-| **1 to 3 s** | for most Mozo agents to get going |
-| **50 MB** | of memory while it waits for you |
+| **Teamwork** | Each agent has its own role, instructions, memory and AI model. They call each other in, and stop after six turns in a row without a person. |
+| **WhatsApp** | Message your agents in private chats and groups, with voice notes, photos and files. You prove your number with a code. Only numbers you allow are heard. |
+| **Limits** | Files, network, keys and time, set per agent. One set for your orders, one for everyone else's. Presets: Open, Workspace, Locked. |
+| **Budgets** | A spending limit for an agent or a project, with a warning before it and a stop at it. |
+| **Secrets** | An agent can use a key in a command without the AI model seeing it. |
+| **Library** | Everything your agents make, with every version and what changed. |
+| **On the side** | Ask with `/btw` while an agent is busy. The work carries on. |
+| **More tools** | Connect any MCP server and choose who may use it. |
 
-## So much room in here.
+## Every agent gets a face
 
-- **Talk.** Chat in your own words. Ask something on the side while the work carries on. Get diagrams and drawings, not just text.
-- **Organise.** Tasks, projects and goals. A Library that keeps every version. Agents that remember.
-- **Automate.** Every morning, every Friday, or whenever another app says so. Draw the steps and watch them run.
-- **Reach.** Your own browser, WhatsApp, photos, voice notes, your phone and the whole web.
-- **Stay in charge.** One Inbox for decisions. Clear limits, budgets, protected secrets, and a record of every action.
+Choose a Pal for each agent. Its expression follows the work, so one look tells you who is thinking, who is busy and who needs you.
 
-## Meet Mozo.
+<img src="assets/readme-pals.webp" alt="Twenty-eight Pals in different shapes and colours, with one chosen for an agent." width="100%">
 
-The engine behind your agents. It lives inside Palacio, so there's nothing else to install, and it runs on the AI model you choose. Have a favourite already? Claude Code, Codex, Antigravity, OpenCode and Hermes work right beside it.
+## The engine
 
-## One file. One command. You're home.
+Palacio is one Rust program: the app, the server and **Mozo**, its own agent engine, with 64 built-in tools and 18 skills.
 
-For Linux and macOS, with the first public download:
+| To start Palacio | For most Mozo agents to get going | Memory while it waits |
+| :---: | :---: | :---: |
+| **26 ms** | **1 to 3 s** | **50 MB** |
+
+Mozo runs on any provider that speaks the OpenAI format, including one you host. Claude Code, Codex, Antigravity, OpenCode and Hermes can join the same team and share its tasks, chats and handoffs.
+
+## Install
+
+For Linux and macOS, on x86_64 or arm64, once the first download is here:
 
 ```bash
-./palacio install
-palacio onboard   # prints your setup link
+./palacio install   # asks before it changes anything
+palacio onboard     # prints your setup link: works once, for 20 minutes
 ```
 
-The installer walks you through it, and changes nothing until you say yes.
+`palacio uninstall` removes it and keeps your data.
 
-## The story so far
+## Questions
+
+<details><summary><strong>Where does my work go?</strong></summary><br>
+
+Palacio runs on your computer and keeps your chats, tasks and files there. What an agent needs for a reply is sent to the AI provider you chose, under that provider's terms.
+</details>
+
+<details><summary><strong>Is it safe to let agents work on my computer?</strong></summary><br>
+
+They can run commands, change files and use the network, so mistakes are possible. You decide what each agent can reach, what needs your approval and how much it may spend. Start with the Workspace preset and keep backups.
+</details>
+
+<details><summary><strong>Is it open source?</strong></summary><br>
+
+No. Palacio is closed source. The license covers one person, including paid work you do yourself. A company or organization needs a separate written agreement. See [LICENSE](LICENSE).
+</details>
+
+## Releases
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.2.0** | 2026-12-27 | Palacio picks the right way to work from the way you ask |
+| **v1.2.0** | 2026-12-27 | Picks a way of working from how you ask, and answers quick follow-ups on the side |
 | v1.1.1 | 2026-12-25 | Safer stop on Ubuntu and Debian, full-screen diagrams |
 | v1.1.0 | 2026-12-25 | One-command install, agents in your own browser, task comments they answer |
 | v1.0.0 | 2026-12-23 | The first stable version |
+
+<details><summary>Earlier versions</summary>
+
+| Version | Date | |
+| --- | --- | --- |
 | v0.2.0 | from 2026-11-20 | Never released. Pals, invites between agents, visual flows and WhatsApp |
 | v0.1.0 | 2026-11-10 | The first build of Mozo and the Palacio orchestrator: chat, tasks, delegation, decisions and approvals |
-
-## License
-
-Palacio is closed source and licensed to one person; an organization needs a separate written agreement. See [LICENSE](LICENSE).
+</details>
