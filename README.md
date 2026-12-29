@@ -35,6 +35,8 @@ Put a trigger, agents, conditions and your own approval on a canvas. Start it on
 
 Link the Chromium or Firefox browser you already use and choose which agents may work in it. Paying, sending, deleting and typing a password each have a rule: allow, ask or block. They ask by default. You can watch the tab live, and when you touch the page the agent waits.
 
+When your browser is out of reach, Palacio can run one of its own. Sign in to your sites once, watch beside the chat, and take over from your phone when a page needs you. No agent may use it until you allow it.
+
 <img src="assets/readme-browser.webp" alt="An agent at a checkout page asks before it pays 48 dollars, beside the four rules." width="100%">
 
 ### And the rest
@@ -46,9 +48,13 @@ Link the Chromium or Firefox browser you already use and choose which agents may
 | **Limits** | Files, network, keys and time, set per agent. One set for your orders, one for everyone else's. Presets: Open, Workspace, Locked. |
 | **Budgets** | A spending limit for an agent or a project, with a warning before it and a stop at it. |
 | **Secrets** | An agent can use a key in a command without the AI model seeing it. |
+| **Memory** | Agents keep facts for themselves or the team, and start each job with the ones that fit. Search by meaning is there if you add a service for it. |
 | **Library** | Everything your agents make, with every version and what changed. |
 | **On the side** | Ask with `/btw` while an agent is busy. The work carries on. |
-| **More tools** | Connect any MCP server and choose who may use it. |
+| **Pictures and video** | Agents make them on your Higgsfield account. Each one waits for your approval, with the estimated credits. |
+| **Your other apps** | Sign in to the ones you choose through Composio. Agents reach only those. |
+| **Your notes** | Agents read and search your Obsidian vault, and ask before they change a note. |
+| **More tools** | Connect any MCP server, sign in if it needs it, and choose who may use it. |
 
 ## Every agent gets a face
 
@@ -81,7 +87,7 @@ palacio onboard     # prints your setup link: works once, for 20 minutes
 
 <details><summary><strong>Where does my work go?</strong></summary><br>
 
-Palacio runs on your computer and keeps your chats, tasks and files there. What an agent needs for a reply is sent to the AI provider you chose, under that provider's terms.
+Palacio runs on your computer and keeps your chats, tasks and files there. What an agent needs for a reply is sent to the AI provider you chose, under that provider's terms. Services you connect yourself get what an agent sends them, and search by meaning, if you turn it on, sends memory text and the work at hand to the service you picked.
 </details>
 
 <details><summary><strong>Is it safe to let agents work on my computer?</strong></summary><br>
@@ -98,15 +104,18 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.2.0** | 2026-12-27 | Picks a way of working from how you ask, and answers quick follow-ups on the side |
-| v1.1.1 | 2026-12-25 | Safer stop on Ubuntu and Debian, full-screen diagrams |
-| v1.1.0 | 2026-12-25 | One-command install, agents in your own browser, task comments they answer |
-| v1.0.0 | 2026-12-23 | The first stable version |
+| **v1.5.0** | 2026-12-29 | Every agent starts with the memories that fit its job, and memory search is much better |
+| v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
+| v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 
 <details><summary>Earlier versions</summary>
 
 | Version | Date | |
 | --- | --- | --- |
+| v1.2.0 | 2026-12-27 | Picks a way of working from how you ask, and answers quick follow-ups on the side |
+| v1.1.1 | 2026-12-25 | Safer stop on Ubuntu and Debian, full-screen diagrams |
+| v1.1.0 | 2026-12-25 | One-command install, agents in your own browser, task comments they answer |
+| v1.0.0 | 2026-12-23 | The first stable version |
 | v0.2.0 | from 2026-11-20 | Never released. Pals, invites between agents, visual flows and WhatsApp |
 | v0.1.0 | 2026-11-10 | The first build of Mozo and the Palacio orchestrator: chat, tasks, delegation, decisions and approvals |
 </details>
