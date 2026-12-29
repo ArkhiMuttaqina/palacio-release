@@ -48,7 +48,7 @@ When your browser is out of reach, Palacio can run one of its own. Sign in to yo
 | **Limits** | Files, network, keys and time, set per agent. One set for your orders, one for everyone else's. Presets: Open, Workspace, Locked. |
 | **Budgets** | A spending limit for an agent or a project, with a warning before it and a stop at it. |
 | **Secrets** | An agent can use a key in a command without the AI model seeing it. |
-| **Memory** | Agents keep facts for themselves or the team, and start each job with the ones that fit. Search by meaning is there if you add a service for it. |
+| **Memory** | Agents keep facts for themselves or the team, and start each job with the ones that fit. Connect an embedding service for semantic search. |
 | **Library** | Everything your agents make, with every version and what changed. |
 | **On the side** | Ask with `/btw` while an agent is busy. The work carries on. |
 | **Pictures and video** | Agents make them on your Higgsfield account. Each one waits for your approval, with the estimated credits. |
@@ -87,7 +87,7 @@ palacio onboard     # prints your setup link: works once, for 20 minutes
 
 <details><summary><strong>Where does my work go?</strong></summary><br>
 
-Palacio runs on your computer and keeps your chats, tasks and files there. What an agent needs for a reply is sent to the AI provider you chose, under that provider's terms. Services you connect yourself get what an agent sends them, and search by meaning, if you turn it on, sends memory text and the work at hand to the service you picked.
+Palacio runs on your computer and keeps your chats, tasks and files there. What an agent needs for a reply is sent to the AI provider you chose, under that provider's terms. Services you connect yourself get what an agent sends them, and semantic search, if you turn it on, sends memory text and the work at hand to the service you picked.
 </details>
 
 <details><summary><strong>Is it safe to let agents work on my computer?</strong></summary><br>
@@ -104,7 +104,7 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.5.0** | 2026-12-29 | New multi-threaded memory search engine: BM25 ranking, English and Indonesian word forms, optional embeddings |
+| **v1.5.0** | 2026-12-29 | New multi-threaded memory search engine with a better ranking algorithm, and optional semantic search |
 | v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
 | v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 
