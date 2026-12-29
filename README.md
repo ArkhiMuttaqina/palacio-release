@@ -104,14 +104,15 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.5.0** | 2026-12-29 | New multi-threaded memory search engine with a better ranking algorithm, and optional semantic search |
+| **v1.6.0** | 2026-12-29 | Built-in or Built-in + Embedding memory search, with a smoke test for the service you connect |
+| v1.5.0 | 2026-12-29 | New multi-threaded memory search engine with a better ranking algorithm, and optional semantic search |
 | v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
-| v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 
 <details><summary>Earlier versions</summary>
 
 | Version | Date | |
 | --- | --- | --- |
+| v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 | v1.2.0 | 2026-12-27 | Picks a way of working from how you ask, and answers quick follow-ups on the side |
 | v1.1.1 | 2026-12-25 | Safer stop on Ubuntu and Debian, full-screen diagrams |
 | v1.1.0 | 2026-12-25 | One-command install, agents in your own browser, task comments they answer |
