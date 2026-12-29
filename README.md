@@ -104,7 +104,7 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.5.0** | 2026-12-29 | Every agent starts with the memories that fit its job, and memory search is much better |
+| **v1.5.0** | 2026-12-29 | New multi-threaded memory search engine: BM25 ranking, English and Indonesian word forms, optional embeddings |
 | v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
 | v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 
