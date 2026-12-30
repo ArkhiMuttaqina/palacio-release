@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://arkhimuttaqina.github.io/palacio-release/"><img src="assets/readme-hero.webp" alt="For the creator, the developer, the researcher and the innovator. And most of all, you." width="880"></a>
+  <a href="https://palacioagents.work/"><img src="assets/readme-hero.webp" alt="For the creator, the developer, the researcher and the innovator. And most of all, you." width="880"></a>
 </p>
 
 <p align="center"><strong>Your own team of AI agents, at home on your own computer.</strong><br>Ask once. Follow along. Make the call.</p>
 
-<p align="center"><a href="https://arkhimuttaqina.github.io/palacio-release/">Try the demos</a> · <a href="#what-it-does">Features</a> · <a href="#install">Install</a> · <a href="#questions">Questions</a> · <a href="#releases">Releases</a> · <a href="LICENSE">License</a></p>
+<p align="center"><a href="https://palacioagents.work/">Try the demos</a> · <a href="#what-it-does">Features</a> · <a href="#install">Install</a> · <a href="#questions">Questions</a> · <a href="#releases">Releases</a> · <a href="LICENSE">License</a></p>
 
 > [!NOTE]
-> There is no public download yet. Choose **Watch → Custom → Releases** and GitHub will tell you when there is.
+> There is no public download yet. Choose **Watch → Custom → Releases** on [palacioagents/palacio](https://github.com/palacioagents/palacio) and GitHub will tell you when there is.
 
 ## You ask one agent. It brings the rest.
 
@@ -104,14 +104,19 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.6.0** | 2026-12-29 | Built-in or Built-in + Embedding memory search, with a smoke test for the service you connect |
-| v1.5.0 | 2026-12-29 | New multi-threaded memory search engine with a better ranking algorithm, and optional semantic search |
-| v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
+| **v1.11.0** | 2026-12-30 | Live Apps: small apps your agents build, each in a sandbox |
+| v1.10.0 | 2026-12-30 | Ask an agent to share your work, and choose who may edit it over WhatsApp |
+| v1.9.0 | 2026-12-30 | Web search with Brave, Tavily, Serper or Exa |
 
 <details><summary>Earlier versions</summary>
 
 | Version | Date | |
 | --- | --- | --- |
+| v1.8.0 | 2026-12-30 | Image models and a fallback, and one hour for a chat turn |
+| v1.7.0 | 2026-12-29 | Drop files anywhere, and OpenCode and Hermes Agent runs work |
+| v1.6.0 | 2026-12-29 | Built-in or Built-in + Embedding memory search, with a smoke test for the service you connect |
+| v1.5.0 | 2026-12-29 | New multi-threaded memory search engine with a better ranking algorithm, and optional semantic search |
+| v1.4.0 | 2026-12-28 | Higgsfield, Composio and Obsidian, sign-in for tool servers, and access per connection |
 | v1.3.0 | 2026-12-28 | Palacio's own browser, which you can watch and take over from your phone |
 | v1.2.0 | 2026-12-27 | Picks a way of working from how you ask, and answers quick follow-ups on the side |
 | v1.1.1 | 2026-12-25 | Safer stop on Ubuntu and Debian, full-screen diagrams |
