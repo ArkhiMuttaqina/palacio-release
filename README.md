@@ -6,8 +6,12 @@
 
 <p align="center"><a href="https://palacioagents.work/">Try the demos</a> · <a href="#what-it-does">Features</a> · <a href="#install">Install</a> · <a href="#questions">Questions</a> · <a href="#releases">Releases</a> · <a href="LICENSE">License</a></p>
 
-> [!NOTE]
-> There is no public download yet. Choose **Watch → Custom → Releases** on [palacioagents/palacio](https://github.com/palacioagents/palacio) and GitHub will tell you when there is.
+> [!IMPORTANT]
+> **Early Access BETA.** You can install and use Palacio today, but things may change or break between versions. Keep backups, and report problems in [Issues](https://github.com/palacioagents/palacio/issues).
+
+```bash
+curl -fsSL https://palacioagents.work/install.sh | sh
+```
 
 ## You ask one agent. It brings the rest.
 
@@ -74,14 +78,29 @@ Mozo runs on any provider that speaks the OpenAI format, including one you host.
 
 ## Install
 
-For Linux and macOS, on x86_64 or arm64, once the first download is here:
+### Linux and macOS
 
 ```bash
-./palacio install   # asks before it changes anything
-palacio onboard     # prints your setup link: works once, for 20 minutes
+curl -fsSL https://palacioagents.work/install.sh | sh
 ```
 
-`palacio uninstall` removes it and keeps your data.
+The script downloads the latest release, checks it against `SHA256SUMS` and runs `palacio install`, which asks before it changes anything and ends with the link that creates your account. `palacio onboard` prints a new link; it works once, for 20 minutes. `palacio uninstall` removes Palacio and keeps your data. Running the command again updates it.
+
+| | x86_64 | arm64 |
+| --- | --- | --- |
+| Linux (glibc 2.35 or newer: Ubuntu 22.04, Debian 12) | `palacio-linux-x86_64` | `palacio-linux-aarch64` |
+| macOS | `palacio-macos-x86_64` | `palacio-macos-aarch64` |
+| Windows | coming soon | coming soon |
+
+To do it by hand, take your file and `SHA256SUMS` from the [releases](https://github.com/palacioagents/palacio/releases):
+
+```bash
+sha256sum -c --ignore-missing SHA256SUMS   # macOS: shasum -a 256 -c --ignore-missing SHA256SUMS
+chmod +x palacio-linux-x86_64
+./palacio-linux-x86_64 install
+```
+
+Agents run their commands in `bash`. A sandbox on Linux also needs bubblewrap or Docker.
 
 ## Questions
 
@@ -95,6 +114,11 @@ Palacio runs on your computer and keeps your chats, tasks and files there. What 
 They can run commands, change files and use the network, so mistakes are possible. You decide what each agent can reach, what needs your approval and how much it may spend. Start with the Workspace preset and keep backups.
 </details>
 
+<details><summary><strong>What does Early Access BETA mean?</strong></summary><br>
+
+You can install it and use it today, but things may change or break between versions. Keep backups of your work.
+</details>
+
 <details><summary><strong>Is it open source?</strong></summary><br>
 
 No. Palacio is closed source. The license covers one person, including paid work you do yourself. A company or organization needs a separate written agreement. See [LICENSE](LICENSE).
@@ -104,7 +128,8 @@ No. Palacio is closed source. The license covers one person, including paid work
 
 | Version | Date | |
 | --- | --- | --- |
-| **v1.11.0** | 2026-12-30 | Live Apps: small apps your agents build, each in a sandbox |
+| **v1.11.1** | 2026-12-31 | Early Access BETA: the first public download |
+| v1.11.0 | 2026-12-30 | Live Apps: small apps your agents build, each in a sandbox |
 | v1.10.0 | 2026-12-30 | Ask an agent to share your work, and choose who may edit it over WhatsApp |
 | v1.9.0 | 2026-12-30 | Web search with Brave, Tavily, Serper or Exa |
 
